@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ded6203ccmbdw"]
+
+[ext_resource type="PackedScene" uid="uid://b0r6pf0lm0ukr" path="res://scenes/player/Player.tscn" id="1_vfb3a"]
+[ext_resource type="PackedScene" uid="uid://bb24uu7julp1l" path="res://scenes/enemies/Slime.tscn" id="2_p7l5n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cejfh"]
+size = Vector2(1681, 27.394928)
+
+[node name="TestRoom" type="Node2D" unique_id=1047047623]
+
+[node name="Ground" type="StaticBody2D" parent="." unique_id=983375773]
+position = Vector2(-0.21741867, 5.7285233)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=414691472]
+position = Vector2(1.7174034, 12.574015)
+shape = SubResource("RectangleShape2D_cejfh")
+
+[node name="Player" parent="." unique_id=1053649489 instance=ExtResource("1_vfb3a")]
+position = Vector2(-168, -67)
+
+[node name="Slime" parent="." unique_id=1493970474 instance=ExtResource("2_p7l5n")]
+position = Vector2(275, -53)
